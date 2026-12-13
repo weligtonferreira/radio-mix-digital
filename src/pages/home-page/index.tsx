@@ -49,7 +49,7 @@ export function HomePage() {
 
             <div>
               <img
-                src='/radio-mix-digital-logo.jpeg'
+                src='/radio-mix-digital-gospel.jpeg'
                 height={300}
                 width={300}
                 alt='Radio Mix Digital'
