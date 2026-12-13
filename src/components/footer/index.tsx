@@ -1,4 +1,6 @@
 export function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer className='w-full'>
       <div className='flex justify-center h-full w-full'>
@@ -43,7 +45,8 @@ export function Footer() {
 
       <div className='w-full flex flex-col lg:flex-row justify-center items-center md:gap-1 px-14 py-8'>
         <p className='text-center text-xs md:text-sm lg:text-base'>
-          Copyright © 2024 Radio Mix Digital - Todos os direitos reservados.
+          Copyright © {currentYear} Radio Mix Digital - Todos os direitos
+          reservados.
         </p>
         <p className='text-center text-xs md:text-sm lg:text-base'>
           Desenvolvido por{' '}
